@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+.venv/
+.env
+
+# Streamlit & local data
+data/app.db
+data/events.csv
+.streamlit/secrets.toml
+
+# Editors
+.vscode/
+.idea/
+*.log
